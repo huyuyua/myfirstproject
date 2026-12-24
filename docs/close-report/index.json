@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T23:42:11+08:00",
+  "generated_at": "2026-12-24T23:00:30+08:00",
   "reports": [
+    {
+      "trade_date": "2026-12-24",
+      "market_state": "平衡震荡",
+      "score": 8.8,
+      "tail_flow": "平稳",
+      "html": "history/2026/2026-12-24.html",
+      "json": "history/2026/2026-12-24.json"
+    },
     {
       "trade_date": "2026-12-23",
       "market_state": "弱势退潮",
