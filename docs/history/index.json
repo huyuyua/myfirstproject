@@ -1,7 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T22:28:19+08:00",
+  "generated_at": "2026-12-24T15:47:45+08:00",
   "days": [
+    {
+      "trade_date": "2026-12-24",
+      "json": "history/2026/2026-12-24.json",
+      "csv": "history/2026/2026-12-24.csv"
+    },
     {
       "trade_date": "2026-12-23",
       "json": "history/2026/2026-12-23.json",
