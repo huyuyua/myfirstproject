@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T23:55:08+08:00",
+  "generated_at": "2026-12-30T23:27:05+08:00",
   "reports": [
+    {
+      "trade_date": "2026-12-30",
+      "market_state": "结构分化",
+      "score": -5.3,
+      "tail_flow": "平稳",
+      "html": "history/2026/2026-12-30.html",
+      "json": "history/2026/2026-12-30.json"
+    },
     {
       "trade_date": "2026-12-29",
       "market_state": "震荡偏强",
