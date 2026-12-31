@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T23:58:55+08:00",
+  "generated_at": "2026-12-31T23:37:12+08:00",
   "reports": [
+    {
+      "trade_date": "2026-12-31",
+      "market_state": "强势进攻",
+      "score": 57.3,
+      "tail_flow": "平稳",
+      "html": "history/2026/2026-12-31.html",
+      "json": "history/2026/2026-12-31.json"
+    },
     {
       "trade_date": "2026-12-30",
       "market_state": "结构分化",
